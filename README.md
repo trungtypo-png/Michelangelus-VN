@@ -71,7 +71,7 @@ Because the original release lacked proper Vietnamese support, **Michelangelus V
 > **Bản quyền font gốc thuộc Microsoft Corporation và Fabbrica di San Pietro (Tòa thánh Vatican), thiết kế bởi Studiogusto.**  
 > Giấy phép gốc ([Michelangelus Fonts EULA](Michelangelus%20Fonts%20EULA.rtf)) nghiêm cấm phân phối lại file font nhị phân và không cho phép sử dụng thương mại.
 
-Repository này **không lưu trữ trực tiếp** các file font nhị phân (`.ttf`, `.cpfont`) trong mã nguồn. Đây là dự án phi thương mại phục vụ mục đích nghiên cứu typography, học tập cá nhân và thưởng thức văn học tiếng Việt. Mã nguồn [`vietnamese_builder.py`](vietnamese_builder.py) và mã băm kiểm tra tính toàn vẹn ([`SHA256SUMS.txt`](SHA256SUMS.txt)) vẫn được giữ công khai cho những ai quan tâm.
+Repository này **không lưu trữ trực tiếp** các file font nhị phân (`.ttf`, `.cpfont`) trong mã nguồn. Đây là dự án phi thương mại phục vụ mục đích nghiên cứu typography, học tập cá nhân và thưởng thức văn học tiếng Việt.
 
 *The original typeface belongs to Microsoft Corporation and Fabbrica di San Pietro, designed by Studiogusto. This repository does not host binary font files and is shared purely as a non-commercial typographic study and personal reading project.*
 
